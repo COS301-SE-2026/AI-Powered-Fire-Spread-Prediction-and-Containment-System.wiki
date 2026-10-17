@@ -8,7 +8,7 @@ Fire Away is an AI-powered wildfire spread prediction and containment system tha
 
 | Demo | Contents |
 |---|---|
-| [Demo 1](Demo-1) | Requirements_v1, UI Wireframes, Brand Style Guide_v1, Demo 1 Video |
+| [Demo 1](Demo-1) | Requirements_v1, UI Wireframes, Demo 1 Video |
 | [Demo 2](Demo-2) | Software Requirements Specification_v2, Software Architecture Specification_v1, Coding Standards_v1, Testing Policy_v1, User Manual_v1, Brand Style Guide_v2 |
 | [Demo 3](Demo-3) | Software Requirements Specification_v3, Software Architecture Specification_v2, Coding Standards_v3, Testing Policy_v2, User Manual_v2, Technical Installation Manual_v1, Service Contract_v1 |
 | [Demo 4](Demo-4) | Software Requirements Specification_v3, Software Architecture Specification_v2, Coding Standards_v3, Testing Policy_v2, User Manual_v3, Technical Installation Manual_v1, Service Contract_v1 | 
