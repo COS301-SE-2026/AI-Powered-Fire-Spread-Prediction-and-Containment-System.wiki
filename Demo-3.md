@@ -1,0 +1,8 @@
+1. [System Requirements Specification](https://github.com/COS301-SE-2026/AI-Powered-Fire-Spread-Prediction-and-Containment-System/blob/main/docs/Demo_3/AI_Powered_Fire_Spread_and_Containment_System_SRS.pdf)
+2. [Software Architecture Specification](https://github.com/COS301-SE-2026/AI-Powered-Fire-Spread-Prediction-and-Containment-System/blob/main/docs/Demo_3/AI_Powered_Fire_Spread_and_Containment_System_Software_Architecture_Specifications.pdf)
+3. [Coding Standards Document](https://github.com/COS301-SE-2026/AI-Powered-Fire-Spread-Prediction-and-Containment-System/blob/main/docs/Demo_3/AI_Powered_Fire_Spread_and_Containment_System_Coding_Standards.pdf)
+4. [Testing Policy](https://github.com/COS301-SE-2026/AI-Powered-Fire-Spread-Prediction-and-Containment-System/blob/main/docs/Demo_3/AI_Powered_Fire_Spread_and_Containment_System_Testing_Policy.pdf)
+5. [Technical Installation Manual](https://github.com/COS301-SE-2026/AI-Powered-Fire-Spread-Prediction-and-Containment-System/blob/main/docs/Demo_3/AI_Powered_Fire_Spread_and_Containment_System_Technical_Installation_Manual.pdf)
+6. [Service Contract](https://github.com/COS301-SE-2026/AI-Powered-Fire-Spread-Prediction-and-Containment-System/blob/main/docs/Demo_3/service_contract.yaml)
+7. [Brand Style Guide](https://fireaway.csml.co.za/brand_style)
+8. [Demo 3 Video](https://drive.google.com/file/d/1HUqzDCWZbNxkSNpc5LPWVbNsd3dMQ__0/view?usp=sharing)
